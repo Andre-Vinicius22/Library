@@ -2,6 +2,7 @@ import entities.Taxpayer;
 import java.util.Scanner;
 
 void main() {
+  Locale.setDefault(Locale.US);
   Scanner scanner = new Scanner(System.in);
 
   System.out.print("Enter the name: ");
